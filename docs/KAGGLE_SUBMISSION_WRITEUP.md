@@ -1,12 +1,17 @@
-# Training Gemma to Reason: A GRPO-Based Approach Using Google Tunix
 
-**Google Tunix Hackathon Submission**
+# Gemma Reasoning Traces with GRPO: Google Tunix Hackathon Submission
 
----
+
+**Kaggle Google Tunix Hackathon Submission**
+
+**Project Repository:** [https://github.com/Unknown1502/Google-Tunix-Hack](https://github.com/Unknown1502/Google-Tunix-Hack)
+
 
 ## Abstract
 
 This submission presents a Group Relative Policy Optimization (GRPO) training pipeline for teaching Gemma 2B to generate structured reasoning traces before producing final answers. Leveraging Google's Tunix library on Kaggle TPU v5e-8 infrastructure, our implementation demonstrates effective reinforcement learning for reasoning capabilities within significant computational constraints. This writeup documents our methodology, technical decisions, and the practical considerations that informed our single-epoch submission strategy.
+
+All code, configuration files, and documentation are available in the public GitHub repository: [https://github.com/Unknown1502/Google-Tunix-Hack](https://github.com/Unknown1502/Google-Tunix-Hack)
 
 ---
 
@@ -298,7 +303,10 @@ Total cost = 5 x $2 = $10
 
 This submission demonstrates a functional GRPO training pipeline for reasoning trace generation using Google's Tunix library. The single-epoch training strategy represents a pragmatic response to computational constraints while delivering a model capable of structured reasoning output. Our implementation prioritizes reproducibility, checkpoint stability, and format compliance as foundational capabilities upon which extended training can build.
 
+
 The complete training notebook, reward function implementations, and configuration parameters are provided for full reproducibility within the Kaggle TPU environment.
+
+**Project Repository:** [https://github.com/Unknown1502/Google-Tunix-Hack](https://github.com/Unknown1502/Google-Tunix-Hack)
 
 ---
 
